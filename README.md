@@ -2,8 +2,8 @@
 
 > **A 0-to-1 FinTech & AI Product Initiative built for retail investors in the Republic of Ireland.**
 
-🔗 **Live Product:** [https://wealth-meridian-copilot-llhtd35m6-wealth-meridian.vercel.app/](https://wealth-meridian-copilot-llhtd35m6-wealth-meridian.vercel.app/)  
-📄 **Product Requirements Document (PRD):** `[https://drive.google.com/file/d/1yzDrwCFNGRUIvJSwKaDS2vbPVLLKjBpd/view?usp=sharing]`  
+🔗 **Live Product:** [https://wealth-meridian-copilot-estnbbr7x-wealth-meridian.vercel.app/](https://wealth-meridian-copilot-estnbbr7x-wealth-meridian.vercel.app/)  
+📄 **Product Requirements Document (PRD):** `[https://drive.google.com/file/d/15ld4vq93QVKBQHTn1lHjZXYXaBnkol_a/view?usp=sharing]`  
 👤 **Product Lead:** Manish Sahni
 
 ---
