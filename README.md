@@ -2,8 +2,8 @@
 
 > **A 0-to-1 FinTech & AI Product Initiative built for retail investors in the Republic of Ireland.**
 
-🔗 **Live Product:** [https://irish-tax-and-wealth-8k1a.bolt.host](https://irish-tax-and-wealth-8k1a.bolt.host)  
-📄 **Product Requirements Document (PRD):** `[Paste Your Google Drive PRD Link Here]`  
+🔗 **Live Product:** [https://wealth-meridian-copilot-llhtd35m6-wealth-meridian.vercel.app/](https://wealth-meridian-copilot-llhtd35m6-wealth-meridian.vercel.app/)  
+📄 **Product Requirements Document (PRD):** `[https://drive.google.com/file/d/1yzDrwCFNGRUIvJSwKaDS2vbPVLLKjBpd/view?usp=sharing]`  
 👤 **Product Lead:** Manish Sahni
 
 ---
