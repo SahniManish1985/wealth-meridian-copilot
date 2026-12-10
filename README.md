@@ -24,7 +24,7 @@ Primary discovery polling conducted within **The Wealth Meridian** retail invest
 1. **AI Irish Tax Q&A Co-Pilot (RAG-Grounded):** Answers queries on Irish ETF Exit Tax, CGT exemptions, FIFO share matching, and Crypto tax with Revenue rule citations and non-advisory disclaimers.
 2. **Irish Tax & FIRE Wealth Simulator:** Interactive slider model comparing post-tax compounding drag across ETFs (8-year Deemed Disposal), Direct Equities/Investment Trusts (CGT), and High-Yield Savings (DIRT).
 3. **1-Click Response Telemetry:** Thumbs-up / thumbs-down feedback loop on AI answers to track helpfulness (`Target: ≥ 85%`).
-4. **v1.1 Cashflow & Surplus Forecaster *(In Progress)*:** Client-side browser tool using exponential smoothing to forecast next-month expenses and investable surplus with zero server-side PII storage.
+4. **v1.1 Cashflow & Surplus Forecaster:** Client-side browser tool using exponential smoothing to forecast next-month expenses and investable surplus with zero server-side PII storage.
 
 ---
 
