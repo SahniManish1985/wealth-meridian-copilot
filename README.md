@@ -12,7 +12,7 @@
 Retail investors in Ireland face high friction navigating domestic investment taxes—specifically the **8-year Deemed Disposal rule on ETFs**, **Capital Gains Tax (CGT) €1,270 annual exemption**, **FIFO share-matching rules**, and **DIRT**. Generic LLMs (ChatGPT/Gemini) frequently hallucinate outdated tax rates or conflate UK tax wrappers (ISAs) with Irish Revenue rules.
 
 ## 📊 User Discovery & Data-Backed Scope Decisions
-Primary discovery polling conducted within **The Wealth Meridian** retail investor community in Ireland (`N = 10` responses) validated feature prioritization:
+Primary discovery polling conducted within **The Wealth Meridian** retail investor community (20 users) in Ireland (`N = 10` responses) validated feature prioritization:
 * **60% (6 votes):** *Irish Tax Rules & Hacks* — Prioritized as **P0 Core MVP**.
 * **20% (2 votes):** *Crisp Market & Risk Alerts* — Deferred to Phase 2.
 * **20% (2 votes):** *Monthly Cashflow Optimization* — Added to v1.1 scope.
